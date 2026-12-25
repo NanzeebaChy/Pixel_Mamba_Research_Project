@@ -1,8 +1,8 @@
 # Pixel-Mamba-Inspired Prototype
 
 ## Contents
-- `notebook/Pixel_Mamba_Inspired_Prototype.ipynb`: compact Colab-ready notebook
-- `docs/Pixel_Mamba_Thesis_Draft.docx`: thesis/report draft
+- `Pixel_Mamba_Inspired_Prototype.ipynb`: compact Colab-ready notebook
+- `Pixel_Mamba_Thesis_Draft.docx`: thesis/report draft
 
 ## Run
 1. Upload the notebook to Google Colab.
